@@ -1,0 +1,2 @@
+var t=document.querySelector("thead tr :nth-child(2)").cloneNode(!0),e=document.querySelector("tfoot tr :nth-child(2)").cloneNode(!0),o=[];document.querySelectorAll("tbody tr").forEach(function(t){var e=t.querySelector("td:nth-child(2)");o.push(e)}),document.querySelector("thead tr :nth-last-child(-n + 2)").after(t),document.querySelector("tfoot tr :nth-last-child(-n + 2)").after(e),document.querySelectorAll("tbody tr").forEach(function(t,e){t.querySelector("td:nth-last-child(-n + 2)").after(o[e].cloneNode(!0))});
+//# sourceMappingURL=index.0acd2f11.js.map
